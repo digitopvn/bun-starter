@@ -82,7 +82,7 @@
     "lint-staged": "^17.0.7",
     "prettier": "^3.2.5",
     "run-script-os": "^1.1.6",
-    "semantic-release": "^25.0.1",
+    "semantic-release": "^26.0.1",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "tslint-config-prettier": "^1.18.0",
